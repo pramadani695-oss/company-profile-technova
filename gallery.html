@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Galeri</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            height: 300px;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+        .gallery-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+            opacity: 0;
+            transition: 0.5s;
+            display: flex;
+            align-items: flex-end;
+            padding: 20px;
+            color: white;
+        }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-item:hover .gallery-overlay { opacity: 1; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html">TECH<span class="text-info">NOVA</span></a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="gallery.html">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-info text-white ms-lg-3 px-4" href="contact.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="text-center mb-5 fade-up">
+            <h1 class="fw-bold display-4">Portofolio Kami</h1>
+            <p class="text-muted">Melihat sekilas proyek dan lingkungan kerja kami.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4 fade-up">
+                <div class="gallery-item shadow">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=500" alt="Work">
+                    <div class="gallery-overlay">
+                        <h5>Dashboard Analytics</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 fade-up" style="animation-delay: 0.2s">
+                <div class="gallery-item shadow">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=500" alt="Team">
+                    <div class="gallery-overlay">
+                        <h5>Team Collaboration</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 fade-up" style="animation-delay: 0.4s">
+                <div class="gallery-item shadow">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=500" alt="App">
+                    <div class="gallery-overlay">
+                        <h5>Mobile Banking App</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
